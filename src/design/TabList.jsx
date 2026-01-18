@@ -1,5 +1,5 @@
 import { startTransition } from "react";
-import { Tabs, TabsList, TabsTrigger } from "@/components//ui/tabs";
+import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import ButtonShimmer from "./ButtonShimmer.jsx";
 import { useOptimistic } from "react";
 
